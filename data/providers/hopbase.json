@@ -1,0 +1,42 @@
+{
+  "name": "HopBase",
+  "slug": "hopbase",
+  "aliases": [
+    "hop-base",
+    "hopbase-ai"
+  ],
+  "category": "Gateway",
+  "website": "https://hop-base.com",
+  "api_base_url": "https://api.hop-base.com/v1",
+  "popular_models": [
+    "claude-sonnet-5-5",
+    "gpt-6.2-sol",
+    "deepseek-v4.1-flash"
+  ],
+  "env_variable": "HOPBASE_API_KEY",
+  "openai_compatible": true,
+  "notes": "Enterprise AI gateway with OpenAI-compatible (/v1) and Anthropic-compatible (https://api.hop-base.com) endpoints, high-concurrency automatic failover, per-key quotas, and read-only MCP management (https://api.hop-base.com/mcp). Model availability is key-scoped via GET /v1/models. Docs: https://hop-base.com/en/docs",
+  "models": [
+    "claude-fable-5-2",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5",
+    "claude-sonnet-5",
+    "gpt-6.3-astra",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol",
+    "gpt-6-sol",
+    "gpt-6-luna",
+    "deepseek-v4.1-flash",
+    "deepseek-v4.1-flash-1017",
+    "deepseek-v4-pro-202606",
+    "qwen4-max",
+    "qwen3.8-max",
+    "qwen3.8-flash",
+    "kimi-k3.1-pro",
+    "kimi-k3",
+    "glm-5.3-flash",
+    "doubao-seed-2-1-pro-260915",
+    "hy4"
+  ]
+}
